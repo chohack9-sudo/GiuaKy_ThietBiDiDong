@@ -1,0 +1,1525 @@
+{
+  "title": "TOEIC Reading · Test 2",
+  "sections": [
+    {
+      "part": 5,
+      "passage": null,
+      "questions": [
+        {
+          "number": 101,
+          "prompt": "Ms. Carpenter will be attending the conference with ------- marketing team.",
+          "options": {
+            "A": "she",
+            "B": "her",
+            "C": "hers",
+            "D": "herself"
+          },
+          "correct": "B",
+          "hint": "Cần tính từ sở hữu đứng trước “marketing team”.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 102,
+          "prompt": "------- the last ten years, Bay City's population has grown by about 27 percent.",
+          "options": {
+            "A": "As",
+            "B": "Against",
+            "C": "During",
+            "D": "Below"
+          },
+          "correct": "C",
+          "hint": "Cụm nêu khoảng thời gian trong mười năm vừa qua.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 103,
+          "prompt": "Please congratulate Alan Schmit, ------- of the Leadership Award in Nursing at Knoll Hospital.",
+          "options": {
+            "A": "won",
+            "B": "wins",
+            "C": "winning",
+            "D": "winner"
+          },
+          "correct": "D",
+          "hint": "Sau tên người cần danh từ chỉ người đoạt giải.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 104,
+          "prompt": "Ireland's largest software producer will ------- be opening a large facility in Cork.",
+          "options": {
+            "A": "soon",
+            "B": "such",
+            "C": "ever",
+            "D": "like"
+          },
+          "correct": "A",
+          "hint": "Dùng trạng từ chỉ thời điểm sắp tới giữa “will” và “be”.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 105,
+          "prompt": "Ashburn Bank's online service has been in high demand -------.",
+          "options": {
+            "A": "lateness",
+            "B": "later",
+            "C": "lately",
+            "D": "latest"
+          },
+          "correct": "C",
+          "hint": "Cần trạng từ mang nghĩa gần đây.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 106,
+          "prompt": "The ------- of videos to electronic press releases can help companies showcase their products.",
+          "options": {
+            "A": "content",
+            "B": "addition",
+            "C": "pictures",
+            "D": "promotion"
+          },
+          "correct": "B",
+          "hint": "Cụm danh từ diễn tả việc thêm video vào thông cáo.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 107,
+          "prompt": "Ms. Hyun is reviewing the training manual to see if updates -------.",
+          "options": {
+            "A": "have need",
+            "B": "needing",
+            "C": "are needed",
+            "D": "to be needed"
+          },
+          "correct": "C",
+          "hint": "Mệnh đề phụ cần động từ chia ở thể bị động.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 108,
+          "prompt": "When leaving the auditorium, please exit ------- the doors on the lower level.",
+          "options": {
+            "A": "except",
+            "B": "inside",
+            "C": "without",
+            "D": "through"
+          },
+          "correct": "D",
+          "hint": "Diễn tả đi xuyên qua cửa.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 109,
+          "prompt": "The judges for this year's screenplay competition include ------- from Hanovi Studios.",
+          "options": {
+            "A": "represents",
+            "B": "representatives",
+            "C": "represented",
+            "D": "represent"
+          },
+          "correct": "B",
+          "hint": "Cần danh từ số nhiều chỉ người đại diện.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 110,
+          "prompt": "I have attached my resume detailing my ------- experience in the hotel industry.",
+          "options": {
+            "A": "extensive",
+            "B": "punctual",
+            "C": "prospective",
+            "D": "accepted"
+          },
+          "correct": "A",
+          "hint": "Tính từ mô tả bề dày kinh nghiệm.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 111,
+          "prompt": "Remember to check the spelling of Mr. Kamashi 's name when ------- the document.",
+          "options": {
+            "A": "revising",
+            "B": "revises",
+            "C": "revised",
+            "D": "revise"
+          },
+          "correct": "A",
+          "hint": "Rút gọn “when you are revising” bằng V-ing.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 112,
+          "prompt": "Residents visited City Hall to ask ------- developers will preserve the historic properties.",
+          "options": {
+            "A": "although",
+            "B": "since",
+            "C": "whether",
+            "D": "both"
+          },
+          "correct": "C",
+          "hint": "Động từ “ask” dẫn một câu hỏi gián tiếp có/không.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 113,
+          "prompt": "The Ford Group's proposed advertising campaign is by far the most ------- we have seen so far.",
+          "options": {
+            "A": "innovate",
+            "B": "innovative",
+            "C": "innovations",
+            "D": "innovatively"
+          },
+          "correct": "B",
+          "hint": "Sau “the most” cần tính từ bổ nghĩa cho chiến dịch.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 114,
+          "prompt": "Solei Landscaping announced that the design for the Cherry Hill building complex is ------- complete.",
+          "options": {
+            "A": "almost",
+            "B": "nearby",
+            "C": "anytime",
+            "D": "yet"
+          },
+          "correct": "A",
+          "hint": "Dùng trạng từ chỉ mức độ gần hoàn thành.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 115,
+          "prompt": "Daniel Nishida, the chief supply officer, asked that ------- be given full responsibility for approving all invoices.",
+          "options": {
+            "A": "he",
+            "B": "him",
+            "C": "his",
+            "D": "himself"
+          },
+          "correct": "A",
+          "hint": "Cần đại từ chủ ngữ trước “be given”.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 116,
+          "prompt": "In preparation for Mr. Kumar's retirement at the end of March, the Carolex Corporation will need to ------- a new facilities director.",
+          "options": {
+            "A": "resume",
+            "B": "compete",
+            "C": "recruit",
+            "D": "conduct"
+          },
+          "correct": "C",
+          "hint": "Công ty phải tuyển người thay thế.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 117,
+          "prompt": "The team's contributions to the Ripton Group's marketing plan were very ------- acknowledged.",
+          "options": {
+            "A": "favor",
+            "B": "favorably",
+            "C": "favorable",
+            "D": "favored"
+          },
+          "correct": "B",
+          "hint": "Cần trạng từ bổ nghĩa cho “acknowledged”.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 118,
+          "prompt": "------- receiving the engineering award, Ms. Kwon made a point of thanking longtime mentors.",
+          "options": {
+            "A": "Onto",
+            "B": "Unlike",
+            "C": "About",
+            "D": "Upon"
+          },
+          "correct": "D",
+          "hint": "Cấu trúc “upon + V-ing” chỉ thời điểm ngay khi.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 119,
+          "prompt": "Please read the list of ------- qualifications to ensure that you have the necessary education and experience for the position.",
+          "options": {
+            "A": "slight",
+            "B": "equal",
+            "C": "obliged",
+            "D": "essential"
+          },
+          "correct": "D",
+          "hint": "Các bằng cấp và kinh nghiệm được mô tả là cần thiết.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 120,
+          "prompt": "Choosing the best software tool to eliminate computer viruses is rarely simple, ------- it is important to seek expert advice.",
+          "options": {
+            "A": "why",
+            "B": "then",
+            "C": "nor",
+            "D": "so"
+          },
+          "correct": "D",
+          "hint": "Mệnh đề sau nêu hệ quả của mệnh đề trước.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 121,
+          "prompt": "Ms. Delgado would like to meet with all loan officers ------- reviewing any more loan applications.",
+          "options": {
+            "A": "now that",
+            "B": "as though",
+            "C": "before",
+            "D": "often"
+          },
+          "correct": "C",
+          "hint": "Cuộc họp diễn ra trước khi xem thêm hồ sơ.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 122,
+          "prompt": "Cedar Branch Hill has a ------- as a business-friendly environment that provides efficient licensing and other legal processes.",
+          "options": {
+            "A": "prediction",
+            "B": "courtesy",
+            "C": "reputation",
+            "D": "statement"
+          },
+          "correct": "C",
+          "hint": "Cụm “have a reputation as” nói về danh tiếng.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 123,
+          "prompt": "The actors held an additional rehearsal ------- perfect their performance in the final scene.",
+          "options": {
+            "A": "considerably",
+            "B": "in order to",
+            "C": "nevertheless",
+            "D": "as a result of"
+          },
+          "correct": "B",
+          "hint": "Cụm chỉ mục đích đứng trước động từ nguyên mẫu.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 124,
+          "prompt": "RZT Technology will double the size of its Toronto laboratory to ------- the organization's rapid growth.",
+          "options": {
+            "A": "assign",
+            "B": "investigate",
+            "C": "experience",
+            "D": "accommodate"
+          },
+          "correct": "D",
+          "hint": "Tăng diện tích để đáp ứng sự phát triển.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 125,
+          "prompt": "Even though Smithton Electronics' second quarter was not -------, the company plans to invest large sums on research.",
+          "options": {
+            "A": "profitable",
+            "B": "profiting",
+            "C": "profitability",
+            "D": "profitably"
+          },
+          "correct": "A",
+          "hint": "Sau “was not” cần tính từ chỉ có lợi nhuận.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 126,
+          "prompt": "The Williamsport Hotel is an ideal venue for the conference because of its ------- to the airport.",
+          "options": {
+            "A": "achievement",
+            "B": "proximity",
+            "C": "competence",
+            "D": "exception"
+          },
+          "correct": "B",
+          "hint": "Lợi thế của khách sạn là ở gần sân bay.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 127,
+          "prompt": "The second training session is for employees ------- responsibilities include processing payroll forms.",
+          "options": {
+            "A": "whose",
+            "B": "which",
+            "C": "what",
+            "D": "who"
+          },
+          "correct": "A",
+          "hint": "Đại từ quan hệ chỉ sở hữu trách nhiệm của nhân viên.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 128,
+          "prompt": "------- poorly the high-speed printer may be functioning, it is still making copies that are adequate for our purposes.",
+          "options": {
+            "A": "Rather",
+            "B": "Seldom",
+            "C": "However",
+            "D": "Thoroughly"
+          },
+          "correct": "C",
+          "hint": "Cấu trúc nhượng bộ “however + trạng từ + chủ ngữ + động từ”.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 129,
+          "prompt": "The long-awaited Weka 2XG digital camera will finally be ------- at a product exhibition on August 16.",
+          "options": {
+            "A": "reduced",
+            "B": "unveiled",
+            "C": "consulted",
+            "D": "resolved"
+          },
+          "correct": "B",
+          "hint": "Máy ảnh sẽ được công bố lần đầu tại triển lãm.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        },
+        {
+          "number": 130,
+          "prompt": "Northeast Community Finance ------- an online system in order to shorten service lines at branch locations.",
+          "options": {
+            "A": "has implemented",
+            "B": "to be implementing",
+            "C": "to have been implementing",
+            "D": "is implemented"
+          },
+          "correct": "A",
+          "hint": "Chủ ngữ cần động từ chia hoàn chỉnh ở thể chủ động.",
+          "shuffle_questions": true,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 6,
+      "passage": "Garden Shade Tree Landscaping\n\nGarden Shade creates tree landscapes and hedges to suit every garden, no matter the size. Our designs have [131] small urban gardens as well as large-scale projects commissioned by architects and property developers. [132] However, no single nursery can offer trees of all species and sizes. That is why Garden Shade has developed close relationships with many specialist growers [133] to provide us with the trees we need. Such resources give us the variety necessary to complete any [134]. In other words, whatever your landscape design dream, we can make it happen.",
+      "questions": [
+        {
+          "number": 131,
+          "prompt": "131",
+          "options": {
+            "A": "transformed",
+            "B": "related",
+            "C": "collected",
+            "D": "planted"
+          },
+          "correct": "A",
+          "hint": "Thiết kế đã làm thay đổi các khu vườn.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 132,
+          "prompt": "132",
+          "options": {
+            "A": "We are here to answer your landscaping questions.",
+            "B": "For most projects, we use trees from our own nurseries.",
+            "C": "Some trees have specific growing requirements.",
+            "D": "Under normal conditions, nursery stock is guaranteed for one year."
+          },
+          "correct": "B",
+          "hint": "Câu sau dùng “However” để nói giới hạn của một vườn ươm đơn lẻ.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 133,
+          "prompt": "133",
+          "options": {
+            "A": "readiness",
+            "B": "readies",
+            "C": "readiest",
+            "D": "ready"
+          },
+          "correct": "D",
+          "hint": "Sau danh từ chỉ người trồng cần tính từ “ready” đi với “to provide”.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 134,
+          "prompt": "134",
+          "options": {
+            "A": "study",
+            "B": "form",
+            "C": "order",
+            "D": "survey"
+          },
+          "correct": "C",
+          "hint": "Danh từ tương ứng với việc hoàn thành đơn đặt hàng của khách.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 6,
+      "passage": "To: Staff\nFrom: Amy Henwith\nDate: 15 January\nSubject: Exciting news\n\nDear Staff,\n\nThanks for a great year! In case you haven't heard, Henwith Home Supply will be [135] our second store this spring. This additional retail site will be located in the shopping centre at the corner of Aberton Parkway and Sutton Avenue in Derbyshire.\n\nWe will be accepting applications for cashiers and sales positions [136] 1 April. The personnel director will review applicants' qualifications from 2 April to 6 April, and [137] is scheduled to begin one week later. [138]\n\nBest,\nAmy Henwith, CEO\nHenwith Home Supply",
+      "questions": [
+        {
+          "number": 135,
+          "prompt": "135",
+          "options": {
+            "A": "moving",
+            "B": "renovating",
+            "C": "expanding",
+            "D": "opening"
+          },
+          "correct": "D",
+          "hint": "Công ty sắp khai trương cửa hàng thứ hai.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 136,
+          "prompt": "136",
+          "options": {
+            "A": "until",
+            "B": "following",
+            "C": "according to",
+            "D": "for"
+          },
+          "correct": "A",
+          "hint": "Ngày 1 tháng 4 là hạn cuối nhận hồ sơ.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 137,
+          "prompt": "137",
+          "options": {
+            "A": "trainer",
+            "B": "training",
+            "C": "train",
+            "D": "trained"
+          },
+          "correct": "B",
+          "hint": "Cần danh từ chỉ việc đào tạo bắt đầu sau khâu xét hồ sơ.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 138,
+          "prompt": "138",
+          "options": {
+            "A": "Feel free to share this news with any interested friends.",
+            "B": "Make sure you have received all of the material.",
+            "C": "Contact Henwith Home Supply if you are still waiting for a response.",
+            "D": "Access to the main entrance will be blocked by construction."
+          },
+          "correct": "A",
+          "hint": "Lời kết khuyến khích nhân viên chia sẻ tin tuyển dụng.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 6,
+      "passage": "Amon Donates to Music School in Grenel City\n\nA spokesperson for Brenda Amon [139] that the pianist made a sizeable donation toward the expansion of the Grenel City Conservatory of Music. \"Without her generous support,\" said Marc Diaz, director of facility planning, \"we would have been limited in our renovation plans going forward.\"\n\n[140] Now, a new wing will be constructed on the south end of the [141] conservatory. Once completed, the building will boast a 700-seat auditorium, state-of-the-art recording studios, and new faculty and administrative offices. Additionally, private practice rooms will be located [142] the current student lounge.",
+      "questions": [
+        {
+          "number": 139,
+          "prompt": "139",
+          "options": {
+            "A": "confirm",
+            "B": "confirmation",
+            "C": "has confirmed",
+            "D": "will confirm"
+          },
+          "correct": "C",
+          "hint": "Cần động từ chia, nêu lời xác nhận gần đây có liên quan hiện tại.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 140,
+          "prompt": "140",
+          "options": {
+            "A": "Ms. Amon's performance at the conservatory was outstanding.",
+            "B": "The project had been delayed because of budget cuts.",
+            "C": "Student enrollment has decreased over the past few years.",
+            "D": "The original conservatory is being converted into student housing."
+          },
+          "correct": "B",
+          "hint": "Từ “Now” chuyển từ khó khăn về ngân sách sang kế hoạch có thể thực hiện.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 141,
+          "prompt": "141",
+          "options": {
+            "A": "temporary",
+            "B": "existing",
+            "C": "corrected",
+            "D": "proposed"
+          },
+          "correct": "B",
+          "hint": "Cánh mới sẽ nối với tòa nhà nhạc viện hiện có.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 142,
+          "prompt": "142",
+          "options": {
+            "A": "adjacent to",
+            "B": "even though",
+            "C": "instead of",
+            "D": "as well as"
+          },
+          "correct": "A",
+          "hint": "Cụm chỉ vị trí liền kề với phòng sinh viên hiện tại.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 6,
+      "passage": "Date: 11 January\nTo: Mitchell Parker <mparker@allmail.co.za>\nFrom: Inez Lofaro <ilofaro@daqtex.co.za>\nSubject: Product recall\n\nDear Mr. Parker,\n\nThank you for your recent [143] of the Daqtex Mini-V camera. We are contacting everyone who has recently bought this product to inform them that certain models are being recalled for repair.\n\nIn these models, the electronic chip that enables the digital conversion of light is faulty. [144] Please [145] whether your camera has this problem by checking the serial number on the bottom of the camera. If it ends with the letters TVX, a repair will be required. Daqtex will pay all shipping costs for sending your Mini-V back to us. In addition, we will repair [146] free of charge.\n\nThank you,\nInez Lofaro, Customer Service Manager\nDaqtex Industries",
+      "questions": [
+        {
+          "number": 143,
+          "prompt": "143",
+          "options": {
+            "A": "purchase",
+            "B": "review",
+            "C": "gift",
+            "D": "demonstration"
+          },
+          "correct": "A",
+          "hint": "“Recent purchase” chỉ giao dịch vừa thực hiện.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 144,
+          "prompt": "144",
+          "options": {
+            "A": "We hope you will enjoy the product for many years to come.",
+            "B": "It is covered in the troubleshooting section of the manual.",
+            "C": "This defect will eventually interfere with the clarity of your images.",
+            "D": "This special feature is unavailable on some older models."
+          },
+          "correct": "C",
+          "hint": "Câu sau lỗi của chip cần giải thích tác động đối với ảnh.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 145,
+          "prompt": "145",
+          "options": {
+            "A": "verification",
+            "B": "verified",
+            "C": "verify",
+            "D": "verifies"
+          },
+          "correct": "C",
+          "hint": "Sau “Please” dùng động từ nguyên mẫu với nghĩa xác minh.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 146,
+          "prompt": "146",
+          "options": {
+            "A": "mine",
+            "B": "it",
+            "C": "theirs",
+            "D": "these"
+          },
+          "correct": "B",
+          "hint": "Đại từ tân ngữ số ít thay cho máy ảnh.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "Fastest Fleet\nRATE OUR SERVICES AND WIN FREE TRAVEL!\nVisit our Web site at www.fastestfleet.com/feedback and fill out the\n5-minute questionnaire. You could win one of 10 FREE round-trip bus\ntrips to any destination within the continental United States!\nYou must be 18 or older to participate. Only customers who have\npreviously traveled with Fastest Fleet are eligible to enter.",
+      "questions": [
+        {
+          "number": 147,
+          "prompt": "Where would the notice likely be seen?",
+          "options": {
+            "A": "In an airport",
+            "B": "In a bus station",
+            "C": "In a train station",
+            "D": "In a ferry terminal"
+          },
+          "correct": "B",
+          "hint": "Giải thưởng là các chuyến xe buýt khứ hồi.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 148,
+          "prompt": "What are customers asked to do?",
+          "options": {
+            "A": "Provide feedback",
+            "B": "Buy a round-trip ticket",
+            "C": "Take advantage of a discount",
+            "D": "Join a customer loyalty program"
+          },
+          "correct": "A",
+          "hint": "Thông báo yêu cầu điền bảng câu hỏi về dịch vụ.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "Daniel Mather (9:38 A.M.)\nHi Sue, are you working at home today?\nSusan Maldini (9:39 A.M.)\nNo, but I'm at an off-site meeting. What's up?\nDaniel Mather (9:41 A.M.)\nThe manager asked me to make hard copies of some contract agreements\nfor our records. I forgot my printer card at home. Could I borrow yours?\nSusan Maldini (9:42 A.M.)\nSure thing. It's in the business card holder on my desk.\nDaniel Mather (9:55 A.M.)\nOkay, done. Thank you! I put it back on your desk.",
+      "questions": [
+        {
+          "number": 149,
+          "prompt": "What task was Mr. Mather given?",
+          "options": {
+            "A": "To send out contracts",
+            "B": "To repair the photocopier",
+            "C": "To monitor employee attendance",
+            "D": "To make copies of some documents"
+          },
+          "correct": "D",
+          "hint": "Daniel nói quản lý yêu cầu bản in của hợp đồng.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 150,
+          "prompt": "At 9:42A.M., what does Ms. Maldini most likely mean when she writes \"Sure thing\"?",
+          "options": {
+            "A": "She can lend Mr. Mather her card.",
+            "B": "She will return to the office.",
+            "C": "She will contact the manager.",
+            "D": "She can copy the agreements."
+          },
+          "correct": "A",
+          "hint": "Susan chỉ chỗ để thẻ cho Daniel mượn.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "MEMO\nTo: Westhauser Laboratories Staff\nFrom: Area manager\nDate: March 22\nRe: Break-time beverages\nBeginning immediately, staff members are asked to contribute toward the\ncost of hot beverages available in our kitchenette. For each cup of coffee or\ntea you pour for yourself, we are requesting that you leave fifty cents.\nPlease note that this amount is still far less than what you would pay at\nthe cafe next to our building.\nEach time you prepare a beverage, just place your payment in the marked\ncan on the counter next to the sink. As in the past, a variety of\nhigh-quality tea and coffee supplies will be made available, and products\nwill be restocked monthly. Your understanding is appreciated so that\neveryone can continue to enjoy conveniently located hot beverages\nthroughout the workday.",
+      "questions": [
+        {
+          "number": 151,
+          "prompt": "What is the purpose of the memo?",
+          "options": {
+            "A": "To explain a new policy",
+            "B": "To discourage long breaks",
+            "C": "To provide a budget update",
+            "D": "To address staff complaints"
+          },
+          "correct": "A",
+          "hint": "“Beginning immediately” mở đầu quy định đóng góp tiền đồ uống.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 152,
+          "prompt": "What are staff members asked to do?",
+          "options": {
+            "A": "Bring their own beverages to work",
+            "B": "Leave payments in a container",
+            "C": "Submit requests for supplies",
+            "D": "Keep the kitchenette tidy"
+          },
+          "correct": "B",
+          "hint": "Đặt tiền vào hộp có đánh dấu cạnh bồn rửa.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "Attention Milwaukee Modern Art Museum Visitors\nThe Meacham Room is closed temporarily as we prepare the space for the\nModern Artist Showcase, which will run from April 1 to June 30.\nWe encourage you to return to experience this much-anticipated exhibit\nthat will feature paintings, sculpture, and multimedia works by\nacclaimed international artists such as Sally Acosta, Frank Kember,\nKimberly Hong, and Matilda Breeland. Of note is newcomer Theodore\nCarmody's sculpture collection that was dubbed \"most exciting debut\nof the decade\" by Ethan Lerner, renowned and respected critic of the\nIreland Arts Chronicle. More information about the featured artists\nand the exhibit can be found at www.milwaukeemodernart.org. Or\ndownload our museum app to keep current with all upcoming events.",
+      "questions": [
+        {
+          "number": 153,
+          "prompt": "What is indicated about the museum?",
+          "options": {
+            "A": "It is promoting an upcoming exhibit on its Web site.",
+            "B": "It is known for its sculpture exhibits.",
+            "C": "It will be closed for renovations in April.",
+            "D": "Its upcoming exhibit is free for museum members."
+          },
+          "correct": "A",
+          "hint": "Trang web đăng thông tin nghệ sĩ và triển lãm.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 154,
+          "prompt": "Who is Ms. Breeland?",
+          "options": {
+            "A": "A journalist",
+            "B": "An artist",
+            "C": "A museum curator",
+            "D": "An art critic"
+          },
+          "correct": "B",
+          "hint": "Breeland nằm trong danh sách các nghệ sĩ tham gia.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 155,
+          "prompt": "Who was praised by Mr. Lerner?",
+          "options": {
+            "A": "Ms. Acosta",
+            "B": "Mr. Kember",
+            "C": "Ms. Hong",
+            "D": "Mr. Carmody"
+          },
+          "correct": "D",
+          "hint": "Lerner gọi bộ sưu tập điêu khắc của Carmody là màn ra mắt nổi bật.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "Change of Work Order\nGeneral Contractor:\nHoward Kleiber Mercrest Construction\n106 Pickens Way. Columbus. OH 43211\nProperty Owner: Oscar Copeland. 866 Andell Road. Columbus. OH 43215\nProject Start Date: July 10\nProject End Date: July 15\nThe contractor is hereby instructed to make the following changes to the contract\ndocuments:\nDescription of Work Added/Deleted:\nClient will now be supplying the countertops and faucet in addition to the\nkitchen cabinets. Therefore. the total project cost will be adjusted to\nonly include the cost of installation.\nOriginal Contract Price: $3,496\nNet Reduction from Previous Contract: -$2,412\nTotal Project Cost with Approved Changes: $1,084\nRevised Payment Schedule:\n15% of total project cost ($162) is due upfront to secure contractor.\n$222 is due on project start date. and the remainder ($700) is due upon\nproject completion.\nAccepted by: Howard Kleiber and Oscar Copeland",
+      "questions": [
+        {
+          "number": 156,
+          "prompt": "Why has the price of a project been adjusted?",
+          "options": {
+            "A": "The client is providing all the materials.",
+            "B": "The client wants to match a competitor's price.",
+            "C": "The contractor installed countertops incorrectly.",
+            "D": "The contractor overestimated the cost of labor."
+          },
+          "correct": "A",
+          "hint": "Khách cung cấp cả vật liệu và chỉ trả chi phí lắp đặt.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 157,
+          "prompt": "How much money will Mr. Copeland most likely give Mr. Kleiber on July 15?",
+          "options": {
+            "A": "$162",
+            "B": "$222",
+            "C": "$700",
+            "D": "$1,084"
+          },
+          "correct": "C",
+          "hint": "Ngày 15 tháng 7 hoàn thành dự án, đến hạn trả phần còn lại.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "To: Dahlia Pawar <dpawar@bronsonco.ca>\nFrom: Anna Bondell <abondell@noaaa.com>\nSubject: Information\nDate: August 25\nDear Ms. Pawar:\nThank you for your continued membership in the North American Architects Association.\nI'm writing to remind you that preregistration for the annual conference closes on\nSeptember 15. - [1] -. This year's conference features more than 100 sessions, an\nexhibit hall, and special workshops. - [2] - .\nPreregistration will save you $30 off the regular registration fee. - [3] -. At the same\ntime, you'll be able to sign up in advance for a group tour of the city and for the VIP\nBanquet, which always fills up quickly. Visit our Web site to register online. - [4] -. If\nyou prefer to register by telephone, contact us at 1-249-555-0177. Please have your\nmembership number available.\nLooking forward to seeing you in Mexico City!\nSincerely,\nAnna Bondell\nMembership Coordinator",
+      "questions": [
+        {
+          "number": 158,
+          "prompt": "What most likely is Ms. Pawar's occupation?",
+          "options": {
+            "A": "Architect",
+            "B": "Writer",
+            "C": "Travel agent",
+            "D": "Conference organizer"
+          },
+          "correct": "A",
+          "hint": "Người nhận là thành viên của hiệp hội kiến trúc sư.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 159,
+          "prompt": "What is NOT a benefit of conference preregistration?",
+          "options": {
+            "A": "A tour of Mexico City",
+            "B": "A hotel room upgrade",
+            "C": "Admission to a dinner",
+            "D": "Reduced registration fees"
+          },
+          "correct": "B",
+          "hint": "Email nêu giảm phí, tham quan và tiệc. Hãy tìm quyền lợi còn lại.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 160,
+          "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"You will also find the complete conference program there.\"",
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          },
+          "correct": "D",
+          "hint": "“There” chỉ website được nhắc ngay trước vị trí này.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "Kurt Webber (4:30P.M.)\nJake and I are grabbing a bite to eat after work, around 5:30. Anyone care to join us?\nDavi Avril (4:31P.M.)\nMaybe. I still have some work to do on the midyear report. Where are you planning to go?\nKurt Webber (4:32P.M.)\nWe're thinking of trying the new Mexican place on Slate Road. It's called Ocho Coronas.\nTim Foxx (4:33P.M.)\nYou're out of luck. That place closed a few days ago.\nKurt Webber (4:34P.M.)\nThat's too bad. I heard great things about it.\nTim Foxx (4:36P.M.)\nHow about Lotus Tacos around the corner? They always have a special menu on Fridays.\nKurt Webber (4:37P.M.)\nThat would be great. Do you want to go to Lotus Tacos, Jake?\nDavi Avril (4:38P.M.)\nOK, but I won't be able to get there till about six.\nJake Rivas (4:39P.M.)\nSounds good to me. And Davi, I just sent you the updated figures for the report.",
+      "questions": [
+        {
+          "number": 161,
+          "prompt": "What are the writers discussing?",
+          "options": {
+            "A": "Where to hold a company banquet",
+            "B": "What restaurant serves the best food",
+            "C": "What is on the menu at Ocho Coronas",
+            "D": "Where to go for dinner"
+          },
+          "correct": "D",
+          "hint": "Các đồng nghiệp bàn địa điểm ăn sau giờ làm.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 162,
+          "prompt": "What information does Mr. Foxx provide about Ocho Coronas?",
+          "options": {
+            "A": "People have recommended it to him.",
+            "B": "It usually opens early on Fridays.",
+            "C": "The food there is not very authentic.",
+            "D": "It is no longer in business."
+          },
+          "correct": "D",
+          "hint": "Foxx nói địa điểm này đã đóng cửa vài ngày trước.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 163,
+          "prompt": "At 4:34P.M., why most likely does Mr. Webber write, \"That's too bad\"?",
+          "options": {
+            "A": "He wanted to try a new restaurant.",
+            "B": "Mr. Foxx cannot complete a project.",
+            "C": "Slate Road is too far away.",
+            "D": "He has a scheduling conflict."
+          },
+          "correct": "A",
+          "hint": "Webber vốn muốn thử nhà hàng mới và đã nghe nhiều lời khen.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 164,
+          "prompt": "What does Mr. Avril decide to do?",
+          "options": {
+            "A": "Research nearby restaurants",
+            "B": "Work extra hours tomorrow",
+            "C": "Join his coworkers for a meal",
+            "D": "Have food delivered to the office"
+          },
+          "correct": "C",
+          "hint": "Avril đồng ý đến Lotus Tacos vào khoảng 6 giờ.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "Multinational Voice Magazine\nPO Box 17999\nGreenlane\nAuckland 1546\nTuata Wehi\n16 Page Street\nWellington 6023\nDear Mr. Wehi,\nOn 25 March, your three-month trial subscription to Multinational Voice Magazine\nwill expire. To continue to receive this vital news resource, please fill out the\npostage-paid renewal card included with this letter and mail it in before the end of\nthis month. You may select from a three-month, six-month, one-year, or two-year\nsubscription. Do note that our two-year offer is by far the most economical. Also,\nthe one- and two-year options include the \"Notable People of the Year\" special\nedition.\nThank you once again for choosing Multinational Voice Magazine. We continually\nstrive to provide the best commentary on global affairs from a New Zealand\nperspective. To provide your feedback, please visit www.mvmagazine.co.nz and fill\nout our online comment form.\nSincerely,\nEstelle Pearson, Customer Service Representative",
+      "questions": [
+        {
+          "number": 165,
+          "prompt": "Why was the letter sent to Mr. Wehi?",
+          "options": {
+            "A": "To report a late payment",
+            "B": "To offer him a refund",
+            "C": "To promote a new service",
+            "D": "To remind him to resubscribe"
+          },
+          "correct": "D",
+          "hint": "Thư báo thời hạn dùng thử và mời gửi thẻ gia hạn.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 166,
+          "prompt": "For about how long has Mr. Wehi been receiving Multinational Voice Magazine?",
+          "options": {
+            "A": "For three months",
+            "B": "For six months",
+            "C": "For one year",
+            "D": "For two years"
+          },
+          "correct": "A",
+          "hint": "Lá thư nêu thời hạn của gói dùng thử.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 167,
+          "prompt": "What is one thing that Mr. Wehi is encouraged to do?",
+          "options": {
+            "A": "Call Ms. Pearson directly",
+            "B": "Offer his opinion",
+            "C": "Attend an event",
+            "D": "Confirm his address"
+          },
+          "correct": "B",
+          "hint": "Người nhận được mời điền biểu mẫu góp ý trực tuyến.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "From: info@morganairportshuttle.com\nTo: tgrant@tivimail.com\nSubject: re: Suitcase on board\nDate: January 19\nDear Mr. Grant,\nThanks for your inquiry. There are a number of suitcases in our storeroom that match\nthe description you provided, but we have not found one bearing a name tag identifying\nyou as the owner. You will need to come over and find yours on-site at 620 Baker St.\nPlease note that you will be asked to indicate what time your bus left the airport\nterminal or, better yet, to present your ticket if you still have it.\nWe are open 6 A.M.-10 P.M. every day. Please do not delay. Due to the large number of\nitems found by our drivers, we have no choice but to limit storage time to 7 days only,\nafter which we dispose of the item.\nRegards,\nGina Steiner\nMorgan Airport Shuttle",
+      "questions": [
+        {
+          "number": 168,
+          "prompt": "Where does Ms. Steiner work?",
+          "options": {
+            "A": "At a transportation service",
+            "B": "At an insurance company",
+            "C": "At a car rental company",
+            "D": "At a travel agency"
+          },
+          "correct": "A",
+          "hint": "Chữ ký cho biết Steiner làm ở dịch vụ xe đưa đón sân bay.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 169,
+          "prompt": "What did Mr. Grant most likely inquire about?",
+          "options": {
+            "A": "Reservation options",
+            "B": "Luggage limitations",
+            "C": "Travel expenses",
+            "D": "Lost property"
+          },
+          "correct": "D",
+          "hint": "Email mô tả các vali tìm được trên xe.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 170,
+          "prompt": "What information will Mr. Grant be asked to provide?",
+          "options": {
+            "A": "His address",
+            "B": "His phone number",
+            "C": "His departure time",
+            "D": "His final destination"
+          },
+          "correct": "C",
+          "hint": "Ông Grant cần nêu giờ xe rời sân bay hoặc xuất trình vé.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 171,
+          "prompt": "What is Mr. Grant advised to do?",
+          "options": {
+            "A": "Take advantage of a discount",
+            "B": "Compare payment options",
+            "C": "Visit the office as soon as possible",
+            "D": "Print out an electronic ticket"
+          },
+          "correct": "C",
+          "hint": "Đồ thất lạc chỉ được giữ trong 7 ngày.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "Spectacular Bridge Created with\nSuper Cranes\nBy Marcia Brunon\nMarch 14\nFive years ago, the town of Stonewell,\nsituated at the foot of the Marshall\nMountains, decided to finance the building\nof a bridge across the Stonewell River. It was\nplanned as a much-needed northern route for\nthe town. - [1] -. The efficiency of the\nproject was directly attributable to two\nRWC451 cranes, manufactured by\nRonsonworks, a company based in England.\nThe two identical tower cranes were\nowned by the construction firm Redding\nBuilders. One crane was assembled at the\nsouth bank of the river, while the other one\nwas placed on a concrete pylon in the center\nof the Stonewell River. - [2] -. The\nassembly of the second crane was\nparticularly challenging, as it required the\nuse of another crane on a floating barge.\n\"Any large project is going to require\nunforeseen adjustments that may disrupt an\nofficial construction schedule,\" said Roger\nLee, chief engineer of Redding Builders.\n- [3] - .In this case, the metal anchors that\nconnected the bridge to the pylons were\ndetermined to be too small. The new anchors\nweighed 22 tons, which is within the safe\nlifting capacity of an RWC451 crane.\n- [4] -. Engineers reinforced the existing\ncranes for extra security, and the cranes\nperformed well.\nToday, this postcard-worthy bridge is the\npride of Stonewell, featuring viewing\nplatforms for pedestrians, hikers, and\nvisitors at the base of each pier overlooking\nthe mountainous valley. Construction\nmaterials and colors harmonize beautifully\nwith the local environment. All design\nelements, including the piers, viewing\nplatforms, and railings, complement the\nnatural landscape, making the bridge a hit\nwith everyone from hikers to the truck\ndrivers who now include it in their regular\nroute.",
+      "questions": [
+        {
+          "number": 172,
+          "prompt": "What is mentioned about the cranes?",
+          "options": {
+            "A": "They are owned by Ronsonworks.",
+            "B": "They were designed specifically for the Stonewell Bridge project.",
+            "C": "They were assembled on the Stonewell Bridge construction site.",
+            "D": "They weigh more than 22 tons."
+          },
+          "correct": "C",
+          "hint": "Bài báo mô tả nơi lắp hai cần cẩu tại công trường.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 173,
+          "prompt": "What is indicated by Mr. Lee?",
+          "options": {
+            "A": "His professional specialty is bridge construction.",
+            "B": "He believes that projects like the Stonewell Bridge always present problems.",
+            "C": "He delayed the Stonewell Bridge project for budgetary reasons.",
+            "D": "His first project as a chief engineer was the Stonewell Bridge."
+          },
+          "correct": "B",
+          "hint": "Lee nói dự án lớn thường cần điều chỉnh ngoài dự kiến.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 174,
+          "prompt": "What is NOT suggested about the Stonewell Bridge?",
+          "options": {
+            "A": "It provides a northward exit out of town.",
+            "B": "It was designed for both pedestrians and vehicles.",
+            "C": "It was designed to blend with the natural setting.",
+            "D": "It required more workers than first estimated."
+          },
+          "correct": "D",
+          "hint": "Đoạn cuối nêu lối đi phía bắc, người đi bộ, xe và sự hài hòa với cảnh quan.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 175,
+          "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"The project, which was expected to take four years, was completed in less than three.\"",
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          },
+          "correct": "A",
+          "hint": "Câu về thời gian hoàn thành dẫn vào lời giải thích về hiệu quả của hai cần cẩu.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "To: Absalom and Twigg Law Firm employees\nFrom: Shawna Montgomery, Office Manager\nSubject: March plans\nSent: February 12\nAttachment: Schedule\n\nAs most of you are aware, our schedule will be a bit challenging during\nthe first week in March. Various rooms and offices will need to be vacated\nfor certain periods to allow work crews to repaint, recarpet, and replace\nold furniture. Affected employees will need to box up all their office items\nby 3 P.M. on the day before their room is scheduled for work (please see\nthe attached schedule). Two teams of workers will be on-site, so more than\none room at a time will need to be vacated. Note that any rooms due for\nwork on Monday must be packed up and vacated by Friday afternoon,\nFebruary 27.\nBoxes will be provided. Leave your boxes in the rooms for the work crews\nto remove. Please label them with your name and office number so that\nthe crews can return them to the correct offices once the work is complete.\nPlease make arrangements to continue working on your assignments while\nthe work crews are in your rooms. The conference room (Room 409) will\nremain available to be used as a workspace during the entire week.\nAnother possible option is to request permission from your supervisor to\ntelecommute for one or two days.\nPlease have patience with these temporary inconveniences and do not\nhesitate to contact me with any questions or concerns.\n\nWORK SCHEDULE — March 2 to March 6\nMonday, March 2 and Tuesday, March 3:\nRoom 401 (meeting room) and Room 403 (Allie Stevens & Matt Beale)\nWednesday, March 4 and Thursday, March 5:\nRoom 402 (Marlene Asbury & Luke Roe) and Room 408 (meeting room)\nFriday, March 6:\nRoom 407 (Jung Li) and Room 404 (Elliot Hagburg & Ana Keller)",
+      "questions": [
+        {
+          "number": 176,
+          "prompt": "Why was the memo sent to employees?",
+          "options": {
+            "A": "To alert them to upcoming renovations",
+            "B": "To announce that the firm will be relocating",
+            "C": "To request feedback about new workplace facilities",
+            "D": "To address their complaints about building maintenance"
+          },
+          "correct": "A",
+          "hint": "Memo báo lịch sơn, thay thảm và thay nội thất.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 177,
+          "prompt": "What are employees instructed to do?",
+          "options": {
+            "A": "Report for work early",
+            "B": "Schedule a meeting with a manager",
+            "C": "Indicate which office supplies are theirs",
+            "D": "Update their contact information online"
+          },
+          "correct": "C",
+          "hint": "Nhân viên phải ghi tên và số phòng trên thùng đồ.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 178,
+          "prompt": "What is stated about Room 409?",
+          "options": {
+            "A": "It will be available for videoconferencing.",
+            "B": "Employees may gather there for work.",
+            "C": "A scheduling meeting will be held there.",
+            "D": "Its furniture will be removed temporarily."
+          },
+          "correct": "B",
+          "hint": "Phòng 409 dùng làm không gian làm việc trong tuần.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 179,
+          "prompt": "When should Ms. Asbury be ready to vacate her office?",
+          "options": {
+            "A": "On February 12",
+            "B": "On February 27",
+            "C": "On March 3",
+            "D": "On March 4"
+          },
+          "correct": "C",
+          "hint": "Phòng 402 thi công ngày 4 tháng 3, cần chuẩn bị trước một ngày.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 180,
+          "prompt": "What is suggested about Mr. Hagburg?",
+          "options": {
+            "A": "He shares an office with a colleague.",
+            "B": "He will work off-site on March 5.",
+            "C": "He is the head of a department.",
+            "D": "He requested the use of a conference room."
+          },
+          "correct": "A",
+          "hint": "Lịch liệt kê cùng lúc Elliot Hagburg và Ana Keller ở phòng 404.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "Livrou Farm\nFresh Organic Produce-From Our Farm to Your Home\nLivrou Farm in Bromont, Quebec, invites you to participate in its community-supported agriculture\nprogram. Members enjoy fresh farm produce during our growing season from June to November.\nSign up for a farm share and receive these benefits:\n• More than 30 varieties of in-season vegetables, fruits, and herbs, harvested by our farm staff and\nprepared for you to pick up at our barn\n• A selection of pick-your-own strawberries, apples, and other fruits\n• Access to our member Web site with recipes, farm updates, and a farm newsletter\n• Discounts on events at the farm, such as the annual summer music festival. Events typically cost\n$15, but members pay $10.\nMembers pick up their shares once a week at the farm. A full-size share is $700 per season, and a\nhalf-size share is $350. Half-size shareholders receive half the amount of produce each week. All\nother benefits remain the same.\nOur farm produce is grown without the use of pesticides or herbicides, and we use only naturally\noccurring fertilizers. For more information or to register for a membership, please see our Web site\nat www.livroufarm.ca.\n\nMembership form\nName: Julien Bernard\nAddress: 78 Dorion Street, Bromont, QC J2L 2K7\nFirst choice pick-up day: Thursday\nSecond choice pick-up day: Friday\nSize of share: Half\nNOTE: Pick-up is between 3 P.M. and 6 P.M.\nPlease provide the names of other individuals in your household. These are the only other individuals who will be permitted to pick up your weekly share.\nNames: Margaux Bernard, Laurent Bernard\nClick HERE to enter payment information on the next page.",
+      "questions": [
+        {
+          "number": 181,
+          "prompt": "What is the purpose of the flyer?",
+          "options": {
+            "A": "To invite people to a farm festival",
+            "B": "To promote community service opportunities",
+            "C": "To share recipes for healthy eating",
+            "D": "To advertise a farm program"
+          },
+          "correct": "D",
+          "hint": "Tờ rơi mời đăng ký chương trình nhận nông sản theo mùa.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 182,
+          "prompt": "What is suggested about the workers at Livrou Farm?",
+          "options": {
+            "A": "They collect farm produce from June to November.",
+            "B": "They update the farm's Web site once a week.",
+            "C": "They create meals using the farm's products.",
+            "D": "They sell farm products at several local markets."
+          },
+          "correct": "A",
+          "hint": "Nhân viên thu hoạch nông sản trong mùa từ tháng 6 đến tháng 11.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 183,
+          "prompt": "What is NOT indicated about Livrou Farm?",
+          "options": {
+            "A": "It publishes a newsletter.",
+            "B": "It uses natural fertilizers.",
+            "C": "It hosts musical performances.",
+            "D": "It offers cooking classes."
+          },
+          "correct": "D",
+          "hint": "Tờ rơi nhắc bản tin, phân tự nhiên và lễ hội âm nhạc.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 184,
+          "prompt": "What is true about Mr. Bernard's membership?",
+          "options": {
+            "A": "He must pick up his produce on Sundays.",
+            "B": "He is the only person allowed to pick up his farm share.",
+            "C": "He will be allowed to pick some of his own fruit.",
+            "D": "He will be able to plant and grow his own vegetables."
+          },
+          "correct": "C",
+          "hint": "Thành viên có quyền tự hái một số loại trái cây.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 185,
+          "prompt": "How much should Mr. Bernard pay for the membership?",
+          "options": {
+            "A": "$10",
+            "B": "$15",
+            "C": "$350",
+            "D": "$700"
+          },
+          "correct": "C",
+          "hint": "Đơn đăng ký chọn nửa suất.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "Professional Seeking Apartment in Burlington\nJorge Janssen <jjanssen@blitzer.com>\nTopic: Real Estate and Housing\nDate: June 23\nI accepted a new position in Burlington and need to relocate near the downtown area\nbefore my start date on August 15. I'm seeking a simple, clean, one-bedroom rental or\nlarger, depending on price. A relaxing location with outdoor seating for entertaining\nfriends or family would be a plus. I do have a car, but I'd appreciate having good access\nto public transportation. I have a budget of around $1,400 monthly to cover all housing\ncosts, including utilities.\n\n\nApartment for Rent in Burlington\nEloise McMahon <mcmahonrental@hmail.com>\nTopic: Real Estate and Housing\nDate: June 23\nBe the first to rent this two-bedroom apartment upon completion of extensive\nrenovations. This property is anticipated to be move-in ready on August 1. It will\nfeature a clean modern look, new floors throughout, and all-new appliances. The\napartment is situated downtown, and students are welcome as it's less than ten minutes\nby bus to Denton University. On-street parking is available with a decal from the City\nTransportation Office. Cats or small dogs are potentially permitted, but with conditions,\nso please inquire. $1,400 rent also pays for water, sewer, garbage pickups, and general\nupkeep of the property. Electricity and natural gas will be the responsibility of the\ntenant. A one-time security deposit equal to one month's rent should be paid upon\nsigning the rental agreement.\n\nTo: Eloise McMahon <mcmahonrental@hmail.com>\nFrom: Jorge Janssen <jjanssen@blitzer.com>\nSubject: Apartment\nDate: June 24\n\nDear Ms. McMahon,\n\nI noticed your rental listing on communitylinkforum.org. From the description it sounds as\nif it may be just what I've been looking for. I'm eager to look over the apartment, and I\njust happen to be in Burlington all this week. My last day in town will be Sunday,\nJune 30. If the place suits me, I'd want to move in the same day that it's expected to be\navailable. The timing would be perfect! I hope to hear from you soon.\nThank you.\nJorge Janssen\n(802) 555-0122",
+      "questions": [
+        {
+          "number": 186,
+          "prompt": "Why is Mr. Janssen relocating?",
+          "options": {
+            "A": "To begin a new job",
+            "B": "To return to his hometown",
+            "C": "To study part-time",
+            "D": "To start his retirement"
+          },
+          "correct": "A",
+          "hint": "Janssen vừa chấp nhận công việc mới tại Burlington.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 187,
+          "prompt": "What aspect of the property does NOT match Mr. Janssen's preferences?",
+          "options": {
+            "A": "The location",
+            "B": "The monthly costs",
+            "C": "The parking availability",
+            "D": "The size"
+          },
+          "correct": "B",
+          "hint": "Tiền thuê đã là $1,400 và điện, khí đốt tính riêng.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 188,
+          "prompt": "For what situation does Ms. McMahon mention that she will need additional information?",
+          "options": {
+            "A": "When changes to the decor are preferred",
+            "B": "When a tenant is ready to pay a security deposit",
+            "C": "When repairs to the apartment are needed",
+            "D": "When someone wants to keep an indoor pet"
+          },
+          "correct": "D",
+          "hint": "Bài đăng yêu cầu hỏi thêm vì chó nhỏ hoặc mèo chỉ được phép có điều kiện.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 189,
+          "prompt": "Why does Mr. Janssen send the e-mail?",
+          "options": {
+            "A": "To agree to the terms of a rental contract",
+            "B": "To change the details of a residential advertisement",
+            "C": "To ask about a feature of an apartment",
+            "D": "To make arrangements to view a property"
+          },
+          "correct": "D",
+          "hint": "Janssen muốn xem căn hộ trong tuần đang ở Burlington.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 190,
+          "prompt": "When does Mr. Janssen wish to start living in the residence?",
+          "options": {
+            "A": "On June 24",
+            "B": "On June 30",
+            "C": "On August 1",
+            "D": "On August 15"
+          },
+          "correct": "C",
+          "hint": "Janssen muốn chuyển vào ngay ngày căn hộ sẵn sàng.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "Kitchenware Utopia Food Processor-Model C3\nYou will never need to buy another food processor! Our best-selling model,\nthe C3, is made of high-quality plastic and easy-to-clean stainless steel.\nFEATURES The unique blade design and powerful motor\nmake this a professional-grade appliance, ideal for busy\nrestaurants of any size.\nWARRANTY We include a seven-year warranty on all parts\nand labor- a reassurance to you that our food processor\nwill last a long time.\nSpecial purchase price: $319.00/KU Club Members: $299.00\nwww.kitchenwareutopia.com/C3/reviews/454\nRating: ***** Review: This product is amazing! I work as a caterer, and I've used a lot of\ndifferent food processors. Kitchenware Utopia's C3 is by far the best I've found.\nIts motor is very powerful, and the many different blades and settings make it\nextremely versatile. The settings are also straightforward. It's expensive but well\nworth the investment, and since I'm a loyalty club member, the price was\nreasonable. My only complaint would be that it's very heavy and therefore not\nas portable as I'd hoped. Overall, though, I'm exceptionally satisfied with this\nproduct.\nPosted by Eli Perles on March 27\n\nWe are very glad to hear you are happy with our C3 food processor. Customer satisfaction\nis our number one priority. We would like to respond to your complaint and provide a\nsuggestion regarding your concerns. Our C2 processor might be better suited to your\nprofessional needs. The C2 offers the same motor size as the C3, but it is much smaller\nthan the C3 in general. However, this model does cost slightly more than the C3. You can\nview the product description by visiting www.kitchenwareutopia.com/C2.\nPosted by Kitchenware Utopia Customer Service on March 28",
+      "questions": [
+        {
+          "number": 191,
+          "prompt": "What is NOT mentioned in the product description as a feature of the C3 food processor?",
+          "options": {
+            "A": "It is very durable.",
+            "B": "It is suitable for commercial kitchens.",
+            "C": "It is larger than competitors' food processors.",
+            "D": "It is a popular model."
+          },
+          "correct": "C",
+          "hint": "Mô tả nói về độ bền, công dụng thương mại và mức độ bán chạy.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 192,
+          "prompt": "What is indicated in the customer review?",
+          "options": {
+            "A": "The C3 comes with detailed instructions.",
+            "B": "Mr. Perles is pleased with his purchase.",
+            "C": "Kitchenware Utopia's customer service is very good.",
+            "D": "Users find the C3 difficult to clean."
+          },
+          "correct": "B",
+          "hint": "Perles đánh giá 5 sao và nói rất hài lòng.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 193,
+          "prompt": "What is suggested about Mr. Perles?",
+          "options": {
+            "A": "He paid $299 for the food processor.",
+            "B": "He purchased some optional parts for the processor.",
+            "C": "He catered a large-scale event on March 27.",
+            "D": "He has never used a food processor before."
+          },
+          "correct": "A",
+          "hint": "Perles là thành viên câu lạc bộ và được giá thành viên.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 194,
+          "prompt": "Why would the C2 processor likely be recommended as more suitable for Mr. Perles?",
+          "options": {
+            "A": "It is inexpensive.",
+            "B": "It is dishwasher safe.",
+            "C": "It is easy to assemble.",
+            "D": "It is lightweight."
+          },
+          "correct": "D",
+          "hint": "C2 nhỏ hơn, giải quyết vấn đề bất tiện khi mang máy nặng.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 195,
+          "prompt": "In the online response, the word \"regarding\" in paragraph 1, line 3, is closest in meaning to",
+          "options": {
+            "A": "looking after",
+            "B": "about",
+            "C": "in comparison",
+            "D": "admiring"
+          },
+          "correct": "B",
+          "hint": "“Regarding” nghĩa là “về” hoặc “liên quan đến”.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "passage": "Ment Hall to Host Piasek Cup Final\nMent Hall, which is currently undergoing\nextensive renovation, will be ready to\nhost the final game of the Piasek Cup\nVolleyball Championship to be held in\nWarsaw this June. Although the project\nhas been in the works for some time, it\nwas the opportunity to host this\nchampionship that provided the economic\nincentive to push the project to its\ncompletion. City officials have confirmed\nthat the construction is progressing\naccording to schedule and will be\ncomplete well before the finals of the\nchampionship.\nSince Ment Hall is the only major arena\nin the country that has never hosted a\nPiasek Cup event, the hall's owners were\nproud to have been chosen to host this\nyear's finale. The final game will\ninaugurate the refurbished hall. The event\nis expected to draw thousands of\nvolleyball fans, and the organizers are\nconfident that Ment Hall will live up to\nthe occasion. Seating 19,000 spectators,\nMent Hall will be double its previous\nsize.\nPiasek Cup Volleyball ChampionshipQuarterfinal Games\n10 June, 3:00 P.M. — Venezuela–Australia, Loave Arena, Bydgoszcz\n10 June, 6:00 P.M. — Poland–France, Timpani Hall, Katowice\n11 June, 3:00 P.M. — Brazil–USA, Polana Center, Cracow\n11 June, 6:00 P.M. — Cuba–Egypt, Mistrz Arena, Wroclaw\n\nSemifinal Games\n13 June, 3:00 P.M. — Winners of 10 June games, Timpani Hall, Katowice\n13 June, 3:00 P.M. — Winners of 11 June games, Polana Center, Cracow\n\nFinal Game\n16 June, 6:00 P.M. — Ment Hall, Warsaw\n\nNOTE: Tickets for the final game are selling fast, so don't wait until\nafter the semifinal games to order. Reserved seating only, no general\nadmission. No refunds.\n\nNews Update\nHALLAX RADIO 108.3 FM\nSports-Volleyball, 10 June\nAt 3:00 P.M., Venezuela will take on Australia\nfor qualification to the semifinals. Our guest\nannouncer will be Vin Cote, retired coach of\nlast year's winning team from Canada.\nAt 6:00 P.M., host team Poland will face off\nagainst France. The game will be covered live\nby Jeremy Bosko.",
+      "questions": [
+        {
+          "number": 196,
+          "prompt": "In the article, the word \"draw\" in paragraph 2, line 7, is closest in meaning to",
+          "options": {
+            "A": "promote",
+            "B": "attract",
+            "C": "sketch",
+            "D": "remove"
+          },
+          "correct": "B",
+          "hint": "“Draw thousands of fans” nói về việc thu hút người đến xem.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 197,
+          "prompt": "What will be changed about Ment Hall?",
+          "options": {
+            "A": "Its ownership",
+            "B": "Its ticket prices",
+            "C": "Its seating capacity",
+            "D": "Its location"
+          },
+          "correct": "C",
+          "hint": "Sức chứa sau cải tạo là 19.000 người, gấp đôi trước đây.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 198,
+          "prompt": "When will the first game be held at a new host venue?",
+          "options": {
+            "A": "On June 10",
+            "B": "On June 13",
+            "C": "On June 14",
+            "D": "On June 16"
+          },
+          "correct": "D",
+          "hint": "Trận chung kết sẽ khai trương hội trường đã cải tạo.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 199,
+          "prompt": "In the schedule, what are people advised to do?",
+          "options": {
+            "A": "Request a refund for tickets that they do not plan to use",
+            "B": "Order tickets immediately after the semifinal games",
+            "C": "Buy tickets for the final game as soon as possible",
+            "D": "Arrive at the final game early"
+          },
+          "correct": "C",
+          "hint": "Vé bán nhanh và lịch khuyên đừng chờ đến hết bán kết.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        },
+        {
+          "number": 200,
+          "prompt": "Where will Mr. Cote be reporting from?",
+          "options": {
+            "A": "Bydgoszcz",
+            "B": "Katowice",
+            "C": "Cracow",
+            "D": "Wroclaw"
+          },
+          "correct": "A",
+          "hint": "Trận Venezuela–Australia lúc 3 giờ ngày 10 tháng 6 diễn ra ở Loave Arena.",
+          "shuffle_questions": false,
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

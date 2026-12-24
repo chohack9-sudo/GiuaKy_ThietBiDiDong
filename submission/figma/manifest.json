@@ -1,0 +1,14 @@
+{
+  "name": "Reading Studio — Khung giao diện",
+  "id": "8492516342094781056",
+  "api": "1.0.0",
+  "main": "design.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": { "allowedDomains": ["none"] },
+  "menu": [
+    { "name": "Gộp giảng viên và học viên", "command": "combined" },
+    { "name": "Website giảng viên", "command": "teacher" },
+    { "name": "Ứng dụng học viên", "command": "student" }
+  ]
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#132e2c">
+  <title>Reading Studio · TOEIC</title>
+  <link rel="stylesheet" href="./studio.css">
+  <script type="module" src="./studio.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a href="./" class="brand"><span class="mark" aria-hidden="true">R</span> Reading Studio</a>
+    <nav id="account" aria-label="Tài khoản"></nav>
+  </header>
+  <main id="studio"></main>
+  <div id="feedback" role="status" aria-live="polite" hidden></div>
+  <dialog id="confirmation">
+    <form method="dialog"><h2>Xác nhận nộp bài</h2><p id="confirmation-text"></p>
+      <div class="actions"><button value="cancel" class="secondary" autofocus>Tiếp tục làm</button>
+      <button value="submit">Nộp bài</button></div>
+    </form>
+  </dialog>
+</body>
+</html>
